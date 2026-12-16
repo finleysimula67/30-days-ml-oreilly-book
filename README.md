@@ -1,4 +1,4 @@
-# ML with Python — Learning Journey
+# ML with Python - Learning Journey
 
 A practical 30-day learning log based on *Introduction to Machine Learning with Python: A Guide for Data Scientists* by Andreas C. Müller and Sarah Guido.
 
