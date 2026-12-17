@@ -9,7 +9,7 @@ This repository records my own explanations, Python experiments, notes, and smal
 - Understand the basic machine-learning workflow, from defining a task to evaluating a model.
 - Learn how Python libraries support numerical computing, data handling, visualisation, and machine learning.
 - Practise with NumPy, SciPy, pandas, Matplotlib, IPython/Jupyter, and scikit-learn.
-- Explore a dataset and build a small classification model as the learning journey progresses.
+- Explore a dataset, prepare training and test data, and build a small classification model as the journey progresses.
 - Maintain a record of concepts, code experiments, questions, errors, and lessons learned.
 
 ## Repository structure
@@ -28,22 +28,25 @@ This repository records my own explanations, Python experiments, notes, and smal
 │   ├── 3-numpy & scipy/
 │   ├── 4-space-representation/
 │   ├── 5-matplotlib/
-│   └── 6-pandas/
-│       ├── README.md
-│       └── <pandas-practice-files>
+│   ├── 6-pandas/
+│   │   ├── README.md
+│   │   └── <pandas-practice-files>
+│   └── 7-scikit-learn/
+│       └── main.py
 ├── notebooks/
 ├── notes/
 │   ├── day-01-introduction-to-machine-learning.md
 │   ├── day-02-task-data-and-python-ecosystem.md
 │   ├── day-03-jupyter-and-library-practice.md
 │   ├── day-04-pandas-and-python-environment.md
-│   └── day-05-exploring-the-iris-dataset.md
+│   ├── day-05-exploring-the-iris-dataset.md
+│   └── day-06-training-and-test-data.md
 └── Projects/
     └── FirstProject-Iris-Species-Detection/
         └── main.py
 ```
 
-The tree reflects the project folders visible in the workspace. Replace the placeholder under `6-pandas/` with the exact names of the files in your folder. If the Iris project folder has a slightly different name, keep its actual name in the tree.
+The tree reflects the folders and files recorded during the learning sessions. Replace `<pandas-practice-files>` with the actual filenames in `libraries/6-pandas/`. Keep folder names in this README consistent with the names in the working repository.
 
 ## Environment setup
 
@@ -91,34 +94,39 @@ Install packages only after activating `.venv`. Installing a package into a diff
 
 Each study day has its own Markdown file in `notes/`. Each note records:
 
-1. The date and reading pages.
+1. The date and reading pages or section.
 2. The concepts studied, explained in my own words.
 3. The code I practised and what each part does.
 4. What I observed from the output.
 5. Questions, mistakes, or concepts to revisit.
 6. The next step in the learning journey.
 
+The day number follows the learning sequence in the book, not the number of calendar days elapsed. A missed study day does not need a replacement number; continue with the next lesson when study resumes.
+
 ## Progress
 
 - [x] Day 1 — Introduction to Machine Learning (12 December 2026)
 - [x] Day 2 — Understanding Your Task and Data; Python and the ML ecosystem (13 December 2026)
 - [x] Day 3 — Jupyter Notebook and Python library practice (14 December 2026)
-- [x] Day 4 — pandas, scikit-learn, and Python environment checks (catch-up session; completed 16 December 2026)
+- [x] Day 4 — pandas, scikit-learn, and Python environment checks (completed 16 December 2026)
 - [x] Day 5 — Exploring the Iris dataset: samples, features, and targets (completed 16 December 2026)
+- [x] Day 6 — Measuring success: preparing training and test data (completed 17 December 2026)
 
-The day number follows the book's learning sequence, not the number of calendar days elapsed. A missed study day does not need a new or replacement day number; continue with the next lesson when you resume.
+## Current project: Iris dataset
 
-## Current project: Iris dataset exploration
+The Iris learning exercise has progressed through three stages:
 
-The first project folder contains an initial exploration of scikit-learn's built-in Iris dataset. The current code inspects the dataset description, species names, feature names, array types, shapes, sample measurements, and target labels.
+1. **Dataset exploration:** Inspect the dataset description, species names, feature names, sample measurements, and target labels.
+2. **Train/test preparation:** Use `train_test_split()` from `sklearn.model_selection` to divide the feature matrix and target labels into training and test portions. The current example produces 112 training samples and 38 test samples, each with four features.
+3. **Next stage:** Train a classifier using the training data, make predictions for the held-out test data, and evaluate its performance.
 
-This is **dataset exploration**, not a trained classification model yet. The next stages are to understand the data more carefully, prepare training and test data, train a suitable classifier, make predictions, and evaluate its performance as covered in the book.
+The current `libraries/7-scikit-learn/main.py` exercise performs the second stage only. It prepares the split; it does not yet fit a model, make predictions, or calculate accuracy.
 
 ## What should not be committed
 
 - Do not commit `.venv/`; it is a local environment and should be excluded in `.gitignore`.
 - Do not commit passwords, API keys, access tokens, or `.env` files.
-- Do not upload scanned textbook pages or redistribute the book. Keep notes in your own words and cite the book as the learning source.
+- Do not upload scanned textbook pages or redistribute the book. Keep notes in my own words and cite the book as the learning source.
 - Generated plots may be committed when they are useful outputs created by the project.
 
 ## Reference
